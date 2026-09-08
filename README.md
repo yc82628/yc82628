@@ -1,9 +1,9 @@
-- 👋 Hi, I’m @yc82628
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning Bachelor's degree in Computer Science
-- 💞️ I’m looking to collaborate on any projects including to code on python, so don't hesitate to contact me
-- 📫 How to reach me? Through my email or LinkedIn
-- ⚡ Fun fact: You will soon know more about me in person. 
+- 👋 Hi, I’m Yu Chuan 
+- 👀 I’m interested in building AI Project LLM, SLM or etc
+
+Fresh out of university, but skipped the conventional path to build AI agents, launch ML projects, and help early-stage ventures find the human intelligence behind artificial intelligence.
+
+If you're building in AI/ML, we speak the same language (mostly Python, dynamic prompts, and excessive amounts of caffeine).
 
 <!---
 yc82628/yc82628 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
